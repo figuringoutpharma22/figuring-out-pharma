@@ -113,6 +113,11 @@ URL: https://figuringoutpharma.com/articles/ozempic-semaglutide-patent-cliff-ind
 Topic: Ozempic patent expiry, semaglutide generic India, Dr Reddy's Novo Nordisk, GLP-1 patent cliff, Delhi High Court patent case, generic semaglutide pricing
 Summary: Covers Novo Nordisk's Indian semaglutide patent (IN'697) expiring on 20 March 2026 after Dr Reddy's won a Delhi High Court obviousness challenge, and the 15+ generics that launched within 48 hours at up to 90% below branded prices. Includes a jurisdiction-by-jurisdiction comparison table (India, Canada, Brazil, China, EU, Japan, US) and clarifies the difference between compounded and generic semaglutide.
 
+### The Glivec Case — how India's Supreme Court drew the line on evergreening
+URL: https://figuringoutpharma.com/articles/novartis-glivec-section-3d-evergreening
+Topic: Novartis v Union of India, Glivec patent, imatinib mesylate, Section 3(d), patent evergreening India, pharmaceutical patent, drug patent India, therapeutic efficacy, TRIPS, mailbox system
+Summary: Covers the fifteen-year fight over Novartis's patent application for the beta crystalline form of imatinib mesylate (Glivec), from India's mailbox system to the Supreme Court's 1 April 2013 judgment. Explains Section 3(d) of the Patents Act, what 'therapeutic efficacy' means, what the Court decided and deliberately did not decide on TRIPS and constitutionality, and the main criticisms of the ruling.
+
 ---
 
 ## Site Information

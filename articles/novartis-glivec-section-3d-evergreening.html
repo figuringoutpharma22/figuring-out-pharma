@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drug Patent Evergreening in India: The Glivec Case</title>
+<meta name="description" content="Why the Supreme Court rejected Novartis's Glivec patent in 2013, what Section 3(d) says, and where India draws the line on drug patent evergreening.">
+<meta property="og:title" content="Drug Patent Evergreening in India: The Glivec Case">
+<meta property="og:description" content="Why the Supreme Court rejected Novartis's Glivec patent in 2013, what Section 3(d) says, and where India draws the line on drug patent evergreening.">
+<meta property="og:url" content="https://figuringoutpharma.com/articles/novartis-glivec-section-3d-evergreening">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://figuringoutpharma.com/images/novartis-glivec-patent-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://figuringoutpharma.com/images/novartis-glivec-patent-cover.jpg">
+<link rel="canonical" href="https://figuringoutpharma.com/articles/novartis-glivec-section-3d-evergreening">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --forest:#1a3a2a;--forest2:#234d38;--forest3:#2d6347;--forest4:#3a7a58;
+  --sage:#7aab8e;--sage2:#a8c9b5;
+  --cream:#faf8f2;--cream2:#f3f0e6;--cream3:#e8e3d4;
+  --gold:#c9a84c;--gold2:#e8c96a;
+  --line:#ddd8c8;--line2:#ccc6b4;
+  --text:#1c1a14;--text2:#4a4638;--text3:#8a8474;
+  --card:#ffffff;
+  --serif:'Playfair Display',Georgia,serif;
+  --body:'Source Serif 4',Georgia,serif;
+  --sans:'DM Sans',sans-serif;
+  --max:960px;--prose:680px;
+}
+[data-theme="dark"]{
+  --cream:#0e1a14;--cream2:#132019;--cream3:#1c2e22;
+  --line:#2a3d30;--line2:#3a5044;
+  --text:#e8f0e4;--text2:#9db89a;--text3:#5a7464;
+  --card:#132019;
+}
+html{font-size:16px;scroll-behavior:smooth;background:var(--cream)}
+body{color:var(--text);font-family:var(--body);line-height:1.7;background:var(--cream);transition:background 0.3s,color 0.3s}
+a{text-decoration:none;color:inherit}
+
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--gold);z-index:9999;width:0%;transition:width 0.1s linear;pointer-events:none}
+
+nav{background:var(--forest);position:sticky;top:0;z-index:300;border-bottom:1px solid rgba(255,255,255,0.06)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:52px;gap:2rem}
+.nav-logo{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.nav-icon{width:24px;height:24px}
+.nav-name{font-family:var(--serif);font-size:0.98rem;font-weight:700;color:#fff;letter-spacing:-0.01em;white-space:nowrap}
+.nav-name em{font-style:italic;font-weight:400;color:var(--sage2)}
+.nav-links{display:flex;gap:0;list-style:none;flex:1;justify-content:center}
+.nav-links a{font-family:var(--sans);font-size:0.7rem;font-weight:400;color:rgba(255,255,255,0.55);padding:6px 13px;transition:color 0.2s;letter-spacing:0.04em;text-transform:uppercase}
+.nav-links a:hover,.nav-links a.active{color:#fff}
+.nav-right{display:flex;align-items:center;gap:0.75rem;flex-shrink:0}
+.nav-theme{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.6);width:30px;height:30px;border-radius:2px;cursor:pointer;font-size:0.82rem;transition:all 0.2s;display:flex;align-items:center;justify-content:center}
+.nav-theme:hover{background:rgba(255,255,255,0.14);color:#fff}
+.nav-sub{background:var(--gold);color:var(--forest);border:none;font-family:var(--sans);font-size:0.68rem;font-weight:600;padding:6px 14px;border-radius:2px;cursor:pointer;letter-spacing:0.05em;text-transform:uppercase;transition:all 0.2s}
+.nav-sub:hover{background:var(--gold2)}
+.nav-hamburger{display:none;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);width:30px;height:30px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;border-radius:2px}
+.nav-hamburger span{display:block;width:14px;height:1.5px;background:currentColor}
+.nav-mobile-menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--forest2);border-bottom:1px solid rgba(255,255,255,0.08);z-index:299;padding:0.5rem 0}
+.nav-mobile-menu a{display:block;font-family:var(--sans);font-size:0.82rem;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:rgba(255,255,255,0.7);padding:1rem 1.25rem;border-bottom:1px solid rgba(255,255,255,0.06)}
+.nav-mobile-menu a:last-child{border-bottom:none}
+
+.cs-header{background:var(--forest);padding:3.5rem 2rem 0;border-bottom:none;position:relative;overflow:hidden}
+.cs-header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,rgba(201,168,76,0.04) 0%,transparent 60%);pointer-events:none}
+.cs-header-inner{max-width:var(--prose);margin:0 auto;position:relative}
+
+.cs-breadcrumb{font-family:var(--sans);font-size:0.62rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--sage);margin-bottom:1.25rem;display:flex;align-items:center;gap:8px}
+.cs-breadcrumb a{color:var(--sage);transition:color 0.2s}
+.cs-breadcrumb a:hover{color:var(--sage2)}
+.cs-breadcrumb-sep{opacity:0.35}
+
+.cs-header-tag{display:inline-flex;align-items:center;font-family:var(--sans);font-size:0.6rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:4px 10px;border-radius:1px;margin-bottom:1rem}
+.t-blue{background:rgba(74,138,181,0.18);color:#7ab4d5}
+
+.cs-title{font-family:var(--serif);font-size:clamp(1.9rem,3.8vw,2.8rem);font-weight:700;color:#fff;line-height:1.15;letter-spacing:-0.025em;margin-bottom:1.1rem}
+.cs-title em{font-style:italic;font-weight:400;color:var(--sage2)}
+.cs-deck{font-family:var(--body);font-size:1.05rem;font-weight:300;color:rgba(255,255,255,0.55);line-height:1.78;font-style:italic;margin-bottom:1.75rem}
+
+.cs-meta-row{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;padding:1.25rem 0;border-top:1px solid rgba(255,255,255,0.1)}
+.cs-meta-author{font-family:var(--sans);font-size:0.75rem;font-weight:500;color:rgba(255,255,255,0.65)}
+.cs-meta-sep{color:rgba(255,255,255,0.18)}
+.cs-meta-date{font-family:var(--sans);font-size:0.7rem;color:rgba(255,255,255,0.38)}
+.cs-meta-time{font-family:var(--sans);font-size:0.68rem;font-weight:500;background:rgba(201,168,76,0.18);color:var(--gold2);padding:3px 9px;border-radius:1px;letter-spacing:0.04em}
+
+.cover{max-width:var(--prose);margin:0 auto;padding:2.5rem 2rem 0}
+.cover-img{width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,var(--forest2),var(--forest3));display:flex;align-items:center;justify-content:center;border:1px solid var(--line);overflow:hidden}
+.cover-caption{font-family:var(--sans);font-size:0.68rem;color:var(--text3);margin-top:0.6rem;font-style:italic;text-align:right}
+
+.cs-layout{max-width:var(--max);margin:0 auto;padding:2.5rem 2rem 4rem;display:grid;grid-template-columns:1fr 220px;gap:4rem;align-items:start}
+
+.cs-sidebar{display:flex;flex-direction:column;gap:1.25rem}
+
+.cs-facts{border:1px solid var(--line);background:var(--cream2)}
+.cs-facts-label{font-family:var(--sans);font-size:0.58rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);padding:0.875rem 1rem 0.625rem;border-bottom:1px solid var(--line)}
+.cs-fact-row{padding:0.625rem 1rem;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.cs-fact-row:last-child{border-bottom:none}
+.cs-fact-key{font-family:var(--sans);font-size:0.58rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3)}
+.cs-fact-val{font-family:var(--sans);font-size:0.78rem;color:var(--text);font-weight:500;line-height:1.4}
+
+.toc{border:1px solid var(--line);padding:1.25rem;background:var(--cream2)}
+.toc-label{font-family:var(--sans);font-size:0.58rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);margin-bottom:0.875rem;padding-bottom:0.625rem;border-bottom:1px solid var(--line)}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:2px}
+.toc-list a{font-family:var(--sans);font-size:0.76rem;font-weight:400;color:var(--text2);padding:4px 8px;display:block;border-left:2px solid transparent;transition:all 0.2s;line-height:1.4}
+.toc-list a:hover,.toc-list a.active{color:var(--forest3);border-left-color:var(--forest3);background:var(--cream)}
+.toc-share{margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line)}
+.toc-share-label{font-family:var(--sans);font-size:0.58rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text3);margin-bottom:0.625rem}
+.share-btn{display:block;width:100%;font-family:var(--sans);font-size:0.72rem;font-weight:500;color:var(--text2);background:var(--cream);border:1px solid var(--line);padding:7px 12px;margin-bottom:6px;cursor:pointer;text-align:left;transition:all 0.2s;letter-spacing:0.02em}
+.share-btn:hover{background:var(--forest);color:#fff;border-color:var(--forest)}
+
+.prose{max-width:var(--prose);font-family:var(--body);font-size:1.05rem;line-height:1.82;color:var(--text2)}
+.prose h2{font-family:var(--serif);font-size:1.45rem;font-weight:700;color:var(--text);line-height:1.25;letter-spacing:-0.02em;margin:2.5rem 0 1rem;padding-top:0.5rem}
+.prose h3{font-family:var(--serif);font-size:1.12rem;font-weight:700;color:var(--text);line-height:1.3;margin:2rem 0 0.75rem;font-style:italic}
+.prose p{margin-bottom:1.4rem;font-weight:300}
+.prose p:last-child{margin-bottom:0}
+.prose strong{color:var(--text);font-weight:500;font-style:normal}
+.prose em{font-style:italic}
+.prose a{color:var(--forest3);text-decoration:underline;text-decoration-color:var(--sage2);text-underline-offset:3px;transition:color 0.2s}
+.prose a:hover{color:var(--forest)}
+.prose ul,.prose ol{padding-left:1.5rem;margin-bottom:1.4rem}
+.prose li{margin-bottom:0.4rem;font-weight:300}
+.prose blockquote{border-left:3px solid var(--gold);padding:0.875rem 1.25rem;margin:2rem 0;background:var(--cream2);font-style:italic;color:var(--text2)}
+.prose blockquote p{margin-bottom:0;font-size:1rem}
+.prose hr{border:none;border-top:1px solid var(--line);margin:2.5rem 0}
+.refs-wrap{margin:2rem 0;border:1px solid var(--line);background:var(--cream2)}
+.refs-toggle{display:flex;align-items:center;justify-content:space-between;padding:0.875rem 1.25rem;cursor:pointer;border-left:3px solid var(--forest3);transition:background 0.2s}
+.refs-toggle:hover{background:var(--cream3)}
+.refs-toggle-label{font-family:var(--sans);font-size:0.78rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:var(--text);display:flex;align-items:center;gap:8px}
+.refs-toggle-label::before{content:'';width:14px;height:14px;border:1px solid var(--forest3);border-radius:50%;display:inline-block;flex-shrink:0}
+.refs-count{font-family:var(--sans);font-size:0.68rem;color:var(--text3);font-weight:400;text-transform:none;letter-spacing:0}
+.refs-icon{font-family:var(--sans);font-size:0.9rem;color:var(--forest3);transition:transform 0.25s}
+.refs-wrap.open .refs-icon{transform:rotate(180deg)}
+.refs-body{max-height:0;overflow:hidden;transition:max-height 0.3s ease}
+.refs-wrap.open .refs-body{max-height:2000px}
+.refs-list{list-style:none;padding:0 1.25rem 1.25rem;margin:0;border-top:1px solid var(--line)}
+.refs-list li{font-family:var(--sans);font-size:0.8rem;color:var(--text2);line-height:1.6;padding:0.75rem 0;border-bottom:1px solid var(--line)}
+.refs-list li:last-child{border-bottom:none}
+.refs-list a{color:var(--forest3);text-decoration:underline;text-decoration-color:var(--sage2);text-underline-offset:2px}
+.refs-list a:hover{color:var(--forest)}
+.refs-note{font-family:var(--sans);font-size:0.78rem;color:var(--text3);font-style:italic;padding:1rem 1.25rem;border-top:1px solid var(--line)}
+.prose .callout{background:var(--cream2);border:1px solid var(--line);border-left:3px solid var(--forest3);padding:1.25rem 1.5rem;margin:2rem 0}
+.prose .callout-label{font-family:var(--sans);font-size:0.62rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--forest3);margin-bottom:0.5rem}
+.prose .callout p{margin-bottom:0;font-size:0.92rem}
+
+.timeline{margin:2.5rem 0;position:relative}
+.timeline-label{font-family:var(--sans);font-size:0.6rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);margin-bottom:1.25rem;display:flex;align-items:center;gap:10px}
+.timeline-label::after{content:'';flex:1;height:1px;background:var(--line)}
+.timeline-item{display:grid;grid-template-columns:80px 1fr;gap:0;margin-bottom:0;position:relative}
+.timeline-item::before{content:'';position:absolute;left:79px;top:8px;bottom:-1px;width:1px;background:var(--line)}
+.timeline-item:last-child::before{display:none}
+.timeline-year{font-family:var(--sans);font-size:0.7rem;font-weight:600;color:var(--text3);padding:0.5rem 1rem 0.5rem 0;letter-spacing:0.04em;line-height:1.6}
+.timeline-content{padding:0.5rem 0 1.25rem 1.25rem;border-left:1px solid var(--line);position:relative}
+.timeline-content::before{content:'';position:absolute;left:-4px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--forest3);border:1px solid var(--cream)}
+.timeline-event{font-family:var(--sans);font-size:0.78rem;font-weight:600;color:var(--text);margin-bottom:0.2rem}
+.timeline-detail{font-family:var(--body);font-size:0.82rem;font-weight:300;color:var(--text2);font-style:italic;line-height:1.6}
+
+.verdict{background:var(--forest);border:none;padding:1.75rem 1.75rem;margin:2.5rem 0;position:relative;overflow:hidden}
+.verdict::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gold)}
+.verdict-label{font-family:var(--sans);font-size:0.6rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--sage);margin-bottom:0.75rem;display:flex;align-items:center;gap:8px}
+.verdict-label::before{content:'';width:18px;height:1px;background:var(--sage)}
+.verdict-text{font-family:var(--body);font-size:1rem;font-weight:300;color:rgba(255,255,255,0.72);line-height:1.82;font-style:italic}
+.verdict-text strong{color:#fff;font-weight:500;font-style:normal}
+
+.art-foot{max-width:var(--prose);margin:0 auto;padding:2.5rem 2rem 0;border-top:1px solid var(--line)}
+.tags-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:2rem}
+.tag-pill{font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;padding:4px 12px;border:1px solid var(--line);color:var(--text3);transition:all 0.2s;cursor:pointer}
+.tag-pill:hover{background:var(--forest);color:#fff;border-color:var(--forest)}
+
+.related{background:var(--cream2);border-top:1px solid var(--line);padding:3.5rem 2rem}
+.related-inner{max-width:var(--max);margin:0 auto}
+.related-head{font-family:var(--serif);font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:1.75rem;padding-bottom:0.75rem;border-bottom:2px solid var(--text);letter-spacing:-0.01em}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line)}
+.rel-card{display:block;padding:1.5rem;border-right:1px solid var(--line);cursor:pointer;transition:background 0.2s}
+.rel-card:last-child{border-right:none}
+.rel-card:hover{background:var(--cream)}
+.rel-card:hover .rel-title{color:var(--forest3)}
+.rel-cat{font-family:var(--sans);font-size:0.58rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--forest3);margin-bottom:0.5rem}
+.rel-title{font-family:var(--serif);font-size:0.95rem;font-weight:700;color:var(--text);line-height:1.35;margin-bottom:0.5rem;transition:color 0.15s;letter-spacing:-0.01em}
+.rel-time{font-family:var(--sans);font-size:0.62rem;color:var(--text3)}
+
+footer{background:var(--forest2);border-top:1px solid rgba(255,255,255,0.06);padding:1.25rem 2rem}
+.foot-inner{max-width:var(--max);margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.foot-logo{display:flex;align-items:center;gap:8px}
+.foot-logo svg{width:20px;height:20px}
+.foot-logo-name{font-family:var(--serif);font-size:0.85rem;font-weight:700;color:rgba(255,255,255,0.65)}
+.foot-logo-name em{font-style:italic;font-weight:400;color:var(--sage)}
+.foot-links{display:flex;gap:1.5rem}
+.foot-links a{font-family:var(--sans);font-size:0.62rem;letter-spacing:0.05em;text-transform:uppercase;color:rgba(255,255,255,0.28);transition:color 0.2s}
+.foot-links a:hover{color:var(--sage2)}
+.foot-copy{font-family:var(--sans);font-size:0.6rem;color:rgba(255,255,255,0.2)}
+
+@media(max-width:768px){
+  .nav-links{display:none}.nav-inner{padding:0 1.25rem}.nav-hamburger{display:flex}
+  .nav-mobile-menu.open{display:block}
+  .cs-header{padding:2.5rem 1.25rem 0}
+  .cover{padding:1.5rem 1.25rem 0}
+  .cs-layout{grid-template-columns:1fr;padding:2rem 1.25rem 3rem;gap:0}
+  .cs-sidebar{order:-1;margin-bottom:2rem}
+  .toc{display:none}
+  .art-foot{padding:2rem 1.25rem 0}
+  .related{padding:2.5rem 1.25rem}
+  .related-grid{grid-template-columns:1fr}
+  .rel-card{border-right:none;border-bottom:1px solid var(--line)}
+  .rel-card:last-child{border-bottom:none}
+  .foot-inner{flex-direction:column;gap:1rem;align-items:flex-start}
+  footer{padding:1.25rem}
+}
+@media(max-width:480px){
+  .nav-inner{height:50px;padding:0 1rem}.nav-name{font-size:0.88rem}
+  .cs-title{font-size:1.75rem!important}
+  .cs-deck{font-size:0.92rem}
+  .timeline-item{grid-template-columns:60px 1fr}
+  .prose{font-size:0.98rem}
+  .prose h2{font-size:1.25rem}
+  .foot-links{flex-wrap:wrap;gap:0.75rem}
+  footer{padding:1rem}
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K3ENKKGSH5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K3ENKKGSH5');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Glivec Case — how India's Supreme Court drew the line on evergreening",
+  "description": "Why the Supreme Court rejected Novartis's Glivec patent in 2013, what Section 3(d) says, and where India draws the line on drug patent evergreening.",
+  "image": {"@type": "ImageObject", "url": "https://figuringoutpharma.com/images/novartis-glivec-patent-cover.jpg", "width": 1200, "height": 675},
+  "author": {"@type": "Person", "name": "Piyush Singh", "url": "https://figuringoutpharma.com/about"},
+  "publisher": {"@type": "Organization", "name": "Figuring Out Pharma", "url": "https://figuringoutpharma.com", "logo": {"@type": "ImageObject", "url": "https://figuringoutpharma.com/og-image.png"}},
+  "datePublished": "2026-11-21T09:00:00+05:30",
+  "dateModified": "2026-11-21T09:00:00+05:30",
+  "mainEntityOfPage": "https://figuringoutpharma.com/articles/novartis-glivec-section-3d-evergreening",
+  "citation": [
+    {"@type": "CreativeWork", "name": "Trials and TRIPS-ulations: Indian patent law and Novartis AG v. Union of India", "author": "Lee, L. L.", "datePublished": "2008", "url": "https://www.jstor.org/stable/24118301"},
+    {"@type": "CreativeWork", "name": "Novartis AG v. Union of India: Evergreening, TRIPS, and Enhanced Efficacy Under Section 3(d)", "author": "Du, D.", "datePublished": "2013"},
+    {"@type": "CreativeWork", "name": "Novartis AG v. Union of India: Why the Court's Narrow Interpretation of Enhanced Efficacy Threatens Domestic and Foreign Drug Development", "author": "Tarsa, K.", "datePublished": "2016"},
+    {"@type": "CreativeWork", "name": "The Indian Patent (Amendment) Act, 2005 and Its Implication on Pharmaceutical Industry, in reference to Novartis vs. Union of India", "author": "Srivastava, S.", "datePublished": "2023"},
+    {"@type": "CreativeWork", "name": "Novartis v. Union of India and the Person Skilled in the Art: A Missed Opportunity", "author": "Thambisetty, S.", "datePublished": "2014", "url": "https://doi.org/10.4337/qmjip.2014.01.04"},
+    {"@type": "CreativeWork", "name": "Novartis AG v. Union of India and Others, (2013) 6 SCC 1", "author": "Supreme Court of India", "datePublished": "2013"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://figuringoutpharma.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Case Studies", "item": "https://figuringoutpharma.com/case-studies"},
+    {"@type": "ListItem", "position": 3, "name": "The Glivec Case", "item": "https://figuringoutpharma.com/articles/novartis-glivec-section-3d-evergreening"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is Section 3(d) of the Indian Patents Act?", "acceptedAnswer": {"@type": "Answer", "text": "Section 3(d) says a new form of a known substance, such as a salt, polymorph or isomer, is not an invention unless it shows enhanced efficacy over the known substance. It was added to the Patents Act in 2005 to stop evergreening, where companies file repeated patents on small changes to a drug to extend their monopoly."}},
+    {"@type": "Question", "name": "Did the Supreme Court ban patent evergreening in the Glivec case?", "acceptedAnswer": {"@type": "Answer", "text": "Not in those words. On 1 April 2013 the Supreme Court held that Section 3(d) sets a second tier of qualifying standards for pharmaceutical products, designed to stop repetitive patenting while keeping the door open for genuine inventions. It rejected Novartis's patent on the beta crystalline form of imatinib mesylate but did not ban improvements to existing drugs."}},
+    {"@type": "Question", "name": "Did the Supreme Court rule on whether Section 3(d) complies with TRIPS?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Madras High Court dismissed Novartis's constitutional and TRIPS challenges on 6 August 2007, and Novartis did not appeal that decision. The Supreme Court appeal dealt only with whether Novartis's application was patentable."}},
+    {"@type": "Question", "name": "Why was the Glivec patent rejected in India?", "acceptedAnswer": {"@type": "Answer", "text": "The beta crystalline form was a polymorph of imatinib mesylate, a salt already known from the Zimmermann patent. Under Section 3(d), Novartis had to show enhanced therapeutic efficacy over the known substance, and the Court held its data did not do that. The 30 per cent bioavailability figure was measured against free-base imatinib, not the mesylate salt."}},
+    {"@type": "Question", "name": "Can higher bioavailability ever satisfy Section 3(d)?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in principle. Paragraph 189 of the judgment says that whether an increase in bioavailability leads to enhanced therapeutic efficacy must be specifically claimed and established by research data. Higher absorption alone is not enough."}},
+    {"@type": "Question", "name": "Is it Glivec or Gleevec?", "acceptedAnswer": {"@type": "Answer", "text": "They are the same drug, imatinib mesylate, made by Novartis. Glivec is the name used in India and Europe, and Gleevec is the name used in the United States."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<div id="prog"></div>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="../">
+      <svg class="nav-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="30" fill="#2d6347"/>
+        <circle cx="32" cy="32" r="22" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <rect x="29" y="14" width="6" height="36" rx="2" fill="#c9a84c"/>
+        <rect x="14" y="29" width="36" height="6" rx="2" fill="#c9a84c"/>
+        <circle cx="32" cy="32" r="4" fill="#ffffff" opacity="0.85"/>
+        <circle cx="32" cy="32" r="2" fill="#c9a84c"/>
+      </svg>
+      <span class="nav-name">Figuring Out <em>Pharma</em></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../blogs">Blogs</a></li>
+      <li><a href="../case-studies" class="active">Case Studies</a></li>
+      <li><a href="../categories">Categories</a></li>
+      <li><a href="../about">About</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-theme" onclick="toggleTheme()" id="themeBtn">&#9790;</button>
+      <a href="https://figuring-outs-newsletter.beehiiv.com/subscribe" target="_blank"><button class="nav-sub">Subscribe</button></a>
+      <button class="nav-hamburger" onclick="toggleMobileMenu()" id="hamburgerBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav-mobile-menu" id="mobileMenu">
+    <a href="../">Home</a>
+    <a href="../blogs">Blogs</a>
+    <a href="../case-studies">Case Studies</a>
+    <a href="../categories">Categories</a>
+    <a href="../about">About</a>
+    <a href="/#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="cs-header">
+  <div class="cs-header-inner">
+    <div class="cs-breadcrumb">
+      <a href="../case-studies">Case Studies</a>
+      <span class="cs-breadcrumb-sep">/</span>
+      <a href="../case-studies?tag=Patent">Patent</a>
+    </div>
+    <div class="cs-header-tag t-blue">Patent</div>
+    <h1 class="cs-title">
+      The Glivec Case —<br><em>how India's Supreme Court drew the line on evergreening</em>
+    </h1>
+    <p class="cs-deck">
+      A leukaemia drug that changed cancer treatment, a patent application for one crystal form of it, and fifteen years of litigation. Here is what the Supreme Court actually decided about this drug patent, and what it deliberately left open.
+    </p>
+    <div class="cs-meta-row">
+      <span class="cs-meta-author">Piyush Singh</span>
+      <span class="cs-meta-sep">·</span>
+      <span class="cs-meta-date">November 2026</span>
+      <span class="cs-meta-sep">·</span>
+      <span class="cs-meta-time">10 min read</span>
+    </div>
+  </div>
+</header>
+
+<div class="cover">
+  <div class="cover-img">
+    <img src="../images/novartis-glivec-patent-cover.jpg" alt="The Glivec case — Novartis, Section 3(d) and patent evergreening in India" style="width:100%;height:100%;object-fit:contain;background:#fff;">
+  </div>
+  <p class="cover-caption">Illustration via Ideogram.ai</p>
+</div>
+
+<div class="cs-layout">
+
+  <article class="prose">
+
+    <p>
+      In April 2013, India's Supreme Court told one of the world's biggest drug companies that it could not have a patent on a version of its own cancer drug. Novartis was not claiming it had invented imatinib again. It wanted protection on one crystal form of imatinib's salt, a form it said was better. The Court's answer is now the most quoted idea in Indian drug patent law: better how, and where is the proof?
+    </p>
+
+    <p>
+      If you have heard "Section 3(d)" mentioned in class and nodded along, this case is the reason it matters.
+    </p>
+
+    <div class="timeline">
+      <div class="timeline-label">How it unfolded</div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1993–96</div>
+        <div class="timeline-content">
+          <div class="timeline-event">Imatinib is patented in the US</div>
+          <div class="timeline-detail">Jürg Zimmermann's team at Ciba-Geigy, later part of Novartis, files for imatinib. US Patent 5,521,184 is granted on 28 May 1996.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">July 1997</div>
+        <div class="timeline-content">
+          <div class="timeline-event">Beta crystalline form filed in Switzerland</div>
+          <div class="timeline-detail">Novartis files for the beta crystalline form of imatinib mesylate. This date becomes its claimed priority date.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">July 1998</div>
+        <div class="timeline-content">
+          <div class="timeline-event">Indian mailbox application filed</div>
+          <div class="timeline-detail">Application 1602/MAS/1998 goes into India's mailbox in Chennai. It will sit unexamined until India allows medicine product patents.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">Nov 2003</div>
+        <div class="timeline-content">
+          <div class="timeline-event">Exclusive marketing rights granted</div>
+          <div class="timeline-detail">Novartis gets exclusive marketing rights in India. Glivec is priced at Rs 1,20,000 a month, a figure the Supreme Court later recorded.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">2005</div>
+        <div class="timeline-content">
+          <div class="timeline-event">India allows product patents on medicines</div>
+          <div class="timeline-detail">The Patents (Amendment) Act, 2005 repeals Section 5 and adds the amended Section 3(d).</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">25 Jan 2006</div>
+        <div class="timeline-content">
+          <div class="timeline-event">Chennai Patent Office rejects the application</div>
+          <div class="timeline-detail">After five pre-grant oppositions, the application is refused on four grounds, including Section 3(d).</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">6 Aug 2007</div>
+        <div class="timeline-content">
+          <div class="timeline-event">Madras High Court upholds Section 3(d)</div>
+          <div class="timeline-detail">Novartis's constitutional and TRIPS challenges are dismissed. Novartis does not appeal.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">26 June 2009</div>
+        <div class="timeline-content">
+          <div class="timeline-event">IPAB rejects the product patent</div>
+          <div class="timeline-detail">The appellate board finds the beta form novel and non-obvious, but still refuses the patent under Section 3(d).</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1 Apr 2013</div>
+        <div class="timeline-content">
+          <div class="timeline-event">Supreme Court dismisses Novartis's appeals</div>
+          <div class="timeline-detail">Justices Aftab Alam and Ranjana Desai uphold the rejection. Novartis's patent bid ends after fifteen years.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 id="a-drug-india-could-not-patent">A drug India could not patent</h2>
+
+    <p>
+      Imatinib was developed in the early 1990s by Jürg Zimmermann at Ciba-Geigy, which later became part of Novartis. It works by blocking the BCR-ABL protein that drives chronic myeloid leukaemia (CML), instead of killing dividing cells across the body like older chemotherapy. When the US FDA approved it in 2001, it changed what a CML diagnosis meant. It is on the WHO list of essential medicines.
+    </p>
+
+    <p>
+      India, however, was not giving product patents on medicines at that time. Under the Patents Act of 1970, you could patent a process for making a drug, but not the drug itself. That began to change when India joined the WTO and agreed to bring its law in line with TRIPS, with a transition period that ended on 1 January 2005. During the transition, India had to run a "mailbox", a system for receiving pharmaceutical product patent applications and holding them unexamined until 2005.
+    </p>
+
+    <p>
+      The problem for Novartis was timing. According to Sivaramjani Thambisetty's analysis, imatinib itself was invented too early to ever enter that mailbox. So Novartis went after something different: a later, refined version of the molecule. This is the same rule that explains why <a href="ranbaxy-and-the-fda">Indian generic companies like Ranbaxy</a> could copy global molecules for decades.
+    </p>
+
+    <h2 id="what-novartis-applied-for">What Novartis actually applied for</h2>
+
+    <p>
+      Imatinib in its basic form is called the free base. Novartis combined it with methanesulfonic acid to make imatinib mesylate, a salt, and then crystallised that salt into a specific shape called the beta crystalline form. That is the form sold as Glivec. Novartis filed for it in Switzerland in July 1997 and in India's mailbox in July 1998.
+    </p>
+
+    <p>
+      Novartis said the beta form was better than the alternatives. It flowed better during manufacturing, was more stable, and absorbed less moisture. Its experts also claimed a 30 per cent increase in bioavailability compared with free-base imatinib.
+    </p>
+
+    <p>
+      In 2003 India granted Novartis exclusive marketing rights while the application was pending. Glivec was priced at Rs 1,20,000 a month. Indian generic makers sold imatinib for a fraction of that.
+    </p>
+
+    <h2 id="section-3d-plain-english">Section 3(d) in plain English</h2>
+
+    <p>
+      When India finally allowed medicine patents in 2005, Parliament added a safeguard. Section 3(d) says that a new form of a known substance is not an invention unless it shows enhanced efficacy. The Explanation attached to it says salts, polymorphs, isomers, particle sizes and similar variations are treated as the same substance unless they differ significantly in properties with regard to efficacy.
+    </p>
+
+    <p>
+      The target is "evergreening": filing patent after patent on small tweaks to a drug to keep a monopoly going. The Supreme Court later noted that during the parliamentary debates, Section 3(d) was the provision the government pointed to when it was asked how the amendment would prevent abuse. The wording of the Explanation, according to Shamnad Basheer, closely resembles a European generic-drug regulatory directive, not a patent law.
+    </p>
+
+    <div class="callout">
+      <div class="callout-label">Evergreening, explained</div>
+      <p>The original patent on a molecule expires after 20 years and cannot be renewed. Evergreening is the attempt to delay generic competition with secondary patents on salts, crystal forms or dosage tweaks. Scholars disagree on how much damage it really does, but the worry is real when the new form is the only one doctors can actually prescribe.</p>
+    </div>
+
+    <h2 id="four-forums">Four forums, fifteen years</h2>
+
+    <p>
+      Novartis's application met five pre-grant oppositions, including from NATCO and the Cancer Patients Aid Association. On 25 January 2006 the Chennai Patent Office rejected it on four grounds: it was anticipated by the Zimmermann patent, it was obvious, it failed Section 3(d), and the claimed priority date was wrong.
+    </p>
+
+    <p>
+      Novartis then went to the Madras High Court and argued that Section 3(d) was unconstitutionally vague and violated TRIPS. On 6 August 2007 the High Court rejected both arguments. It said Indian courts could not strike down a law for breaching a treaty India had not written into its own law, and that TRIPS disputes belonged at the WTO. Novartis did not appeal. That matters, because it means the Supreme Court never ruled on constitutionality or TRIPS compliance. People get this wrong all the time.
+    </p>
+
+    <p>
+      In 2009 the Intellectual Property Appellate Board (IPAB) partly agreed with Novartis. It found the beta form novel and non-obvious, and accepted its Swiss priority date. But it held that a 30 per cent bioavailability gain is not "therapeutic efficacy" and rejected the product patent under Section 3(d). Both sides appealed to the Supreme Court.
+    </p>
+
+    <h2 id="what-supreme-court-decided">What the Supreme Court decided about this pharmaceutical patent</h2>
+
+    <p>
+      On 1 April 2013, Justices Aftab Alam and Ranjana Desai dismissed Novartis's appeals. The main findings:
+    </p>
+
+    <p>
+      <strong>Section 3(d) is a real second hurdle.</strong> The Court said it sets up a "second tier of qualifying standards" for chemical and pharmaceutical substances, designed to leave the door open for true inventions while checking repetitive patenting.
+    </p>
+
+    <p>
+      <strong>Imatinib mesylate was already known, and so was its efficacy.</strong> The Court pointed to the Zimmermann patent, which disclosed methanesulfonic acid as a salt-forming option, and to Novartis's own FDA application showing trials in 1,234 CML patients. So the beta crystalline form had to show enhanced efficacy over imatinib mesylate.
+    </p>
+
+    <p>
+      <strong>Novartis's data compared the wrong things.</strong> Its bioavailability study measured the beta form against free-base imatinib, not against the mesylate salt that came before it.
+    </p>
+
+    <p>
+      <strong>Efficacy means therapeutic efficacy.</strong> For a drug meant to cure a disease, the Court held that efficacy can only mean therapeutic efficacy, the actual healing effect. Better flow, stability or moisture resistance did not count. On bioavailability, the Court said that whether it leads to better therapeutic efficacy must be specifically claimed and established by research data.
+    </p>
+
+    <h2 id="what-court-left-open">What the Court did not decide</h2>
+
+    <p>
+      This is the part most summaries skip.
+    </p>
+
+    <p>
+      The Court did not rule on whether Section 3(d) is constitutional or TRIPS-compliant, because the Madras High Court had already dealt with those points and Novartis did not appeal. It did not decide whether the beta form involved an inventive step; it said there was no need to go into that. And it did not say higher bioavailability can never qualify. The judgment is also not a blanket ban on improving existing drugs: it expressly says the door stays open for genuine inventions.
+    </p>
+
+    <h2 id="the-numbers">The numbers</h2>
+
+    <p>
+      The price gap was large. The Supreme Court recorded Rs 1,20,000 a month for Glivec during the exclusive marketing period. A 2004 BMJ figure cited by Linda Lee puts Indian generic imatinib at roughly a tenth of that. The New York Times reported in 2012, as cited by Dorothy Du, that the US price was about $70,000 a year while Indian generics cost around $2,500. For more on how these gaps arise, see <a href="how-drugs-are-priced-in-india">how drugs are priced in India</a>.
+    </p>
+
+    <p>
+      Novartis also ran a patient assistance programme, GIPAP, giving imatinib free to eligible patients. But Lee, citing a 2003 New York Times report, notes that Novartis began its Indian donations with a warning that they would stop if generics launched. Sources disagree on how far generics were actually stopped after 2003, so treat that part of the story with care.
+    </p>
+
+    <p>
+      After the judgment, because imatinib's free base was never patented in India and the beta form was refused, Indian generic makers stayed free to manufacture and export imatinib.
+    </p>
+
+    <h2 id="what-critics-say">What critics still say</h2>
+
+    <p>
+      Dorothy Du and Kevin Tarsa argue that "therapeutic efficacy" is too narrow. It leaves out improvements like fewer side effects, heat stability for tropical storage, or turning an injection into a tablet. They also say the Court's evergreening comparison was unfair, because free-base imatinib was never something patients could be given as a tablet. Thambisetty argues that Section 3(d) should have been treated as part of the "person skilled in the art" inventive-step test, not as a separate eligibility bar, which she says leaves it more exposed on TRIPS Article 27.
+    </p>
+
+    <p>
+      There is also a practical worry about paragraph 189: how much clinical data is enough, and do you need expensive human trials years before you can even get a patent?
+    </p>
+
+    <p>
+      On the other side, the multinational industry (the US body PhRMA and India's OPPI) argued the ruling would discourage companies from launching improved versions in India. Indian generic makers and patient groups argued the opposite.
+    </p>
+
+    <h2 id="after-2013">What happened after</h2>
+
+    <p>
+      The case still shapes Indian drug patent fights. In the Delhi High Court's dapagliflozin dispute (AstraZeneca v Intas, 2021), the defendants invoked Novartis's point that there should not be a vast gap between what a patent covers and what it discloses. You will recognise the same genus-versus-species instinct in the <a href="ozempic-semaglutide-patent-cliff-india">Ozempic case</a>, even though that one was decided on obviousness grounds, not Section 3(d). And the layered-patent playbook that Section 3(d) tries to limit is exactly what companies used to extend blockbusters like <a href="lipitor-patent-cliff">Lipitor</a>.
+    </p>
+
+    <div class="verdict">
+      <div class="verdict-label">The verdict</div>
+      <p class="verdict-text">
+        The Glivec case did not say new versions of old drugs can never be patented in India. It said that if you want a patent on a new form of a known drug, <strong>you must show the new form actually works better in the patient, with data.</strong> For a company, that moves the burden from paperwork to proof, and it is why Section 3(d) is the first thing an Indian patent examiner checks on a secondary pharmaceutical patent.
+      </p>
+    </div>
+
+    <h2 id="what-this-means">What this means for you</h2>
+
+    <p>
+      If you are heading into regulatory affairs, IP, a generics company or even brand strategy, this is the case that will come up. Three questions to carry with you: is it a new form of a known substance, what exactly is the "known efficacy", and what evidence shows enhanced therapeutic efficacy over the immediate predecessor, not just over something older? Interviewers in IP and regulatory roles like the difference between novelty, inventive step and Section 3(d), because most people blur them.
+    </p>
+
+    <p>
+      It is also a reminder of how patent law and pricing meet. The same system that decides who can make a medicine also decides what it costs, and a pharmaceutical patent decision in a courtroom ends up on a patient's monthly bill.
+    </p>
+
+    <h2 id="faq">Quick answers</h2>
+
+    <h3>What is Section 3(d) of the Indian Patents Act?</h3>
+    <p>Section 3(d) says a new form of a known substance, such as a salt, polymorph or isomer, is not an invention unless it shows enhanced efficacy over the known substance. It was added to the Patents Act in 2005 to stop evergreening, where companies file repeated patents on small changes to a drug to extend their monopoly.</p>
+
+    <h3>Did the Supreme Court ban patent evergreening in the Glivec case?</h3>
+    <p>Not in those words. On 1 April 2013 the Supreme Court held that Section 3(d) sets a second tier of qualifying standards for pharmaceutical products, designed to stop repetitive patenting while keeping the door open for genuine inventions. It rejected Novartis's patent on the beta crystalline form of imatinib mesylate but did not ban improvements to existing drugs.</p>
+
+    <h3>Did the Supreme Court rule on whether Section 3(d) complies with TRIPS?</h3>
+    <p>No. The Madras High Court dismissed Novartis's constitutional and TRIPS challenges on 6 August 2007, and Novartis did not appeal that decision. The Supreme Court appeal dealt only with whether Novartis's application was patentable.</p>
+
+    <h3>Why was the Glivec patent rejected in India?</h3>
+    <p>The beta crystalline form was a polymorph of imatinib mesylate, a salt already known from the Zimmermann patent. Under Section 3(d), Novartis had to show enhanced therapeutic efficacy over the known substance, and the Court held its data did not do that. The 30 per cent bioavailability figure was measured against free-base imatinib, not the mesylate salt.</p>
+
+    <h3>Can higher bioavailability ever satisfy Section 3(d)?</h3>
+    <p>Yes, in principle. Paragraph 189 of the judgment says that whether an increase in bioavailability leads to enhanced therapeutic efficacy must be specifically claimed and established by research data. Higher absorption alone is not enough.</p>
+
+    <h3>Is it Glivec or Gleevec?</h3>
+    <p>They are the same drug, imatinib mesylate, made by Novartis. Glivec is the name used in India and Europe, and Gleevec is the name used in the United States.</p>
+
+    <div class="refs-wrap" id="refsBox">
+      <div class="refs-toggle" onclick="toggleRefs()">
+        <span class="refs-toggle-label">References <span class="refs-count">(6 sources)</span></span>
+        <span class="refs-icon">&#9660;</span>
+      </div>
+      <div class="refs-body">
+        <ul class="refs-list">
+          <li>Lee, L. L. (2008). Trials and TRIPS-ulations: Indian patent law and Novartis AG v. Union of India. <em>Berkeley Technology Law Journal</em>, 23(1), 281–313. <a href="https://www.jstor.org/stable/24118301" target="_blank">JSTOR</a></li>
+          <li>Du, D. (2013). Novartis AG v. Union of India: "Evergreening," TRIPS, and "Enhanced Efficacy" Under Section 3(d). <em>Journal of Intellectual Property Law</em>, 21, 223.</li>
+          <li>Tarsa, K. (2016). Novartis AG v. Union of India: Why the Court's Narrow Interpretation of Enhanced Efficacy Threatens Domestic and Foreign Drug Development. <em>Boston College International &amp; Comparative Law Review</em>, 39, 40.</li>
+          <li>Srivastava, S. (2023). The Indian Patent (Amendment) Act, 2005 and Its Implication on Pharmaceutical Industry, in reference to Novartis vs. Union of India. <em>International Journal of Legal Science and Innovation</em>, 5(4), 51–64.</li>
+          <li>Thambisetty, S. (2014). Novartis v. Union of India and the Person Skilled in the Art: A Missed Opportunity. <a href="https://doi.org/10.4337/qmjip.2014.01.04" target="_blank">DOI</a></li>
+          <li>Novartis AG v. Union of India and Others, (2013) 6 SCC 1 (Supreme Court of India, 1 April 2013).</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr>
+
+    <p>
+      <em>If this was useful, the next piece worth reading is on <a href="ozempic-semaglutide-patent-cliff-india">Ozempic's patent expiry in India</a> — a more recent Indian court fight over layered patents, decided on a different legal ground than the one covered here.</em>
+    </p>
+
+  </article>
+
+  <aside class="cs-sidebar">
+
+    <div class="cs-facts">
+      <div class="cs-facts-label">Case at a glance</div>
+      <div class="cs-fact-row">
+        <div class="cs-fact-key">Drug / Molecule</div>
+        <div class="cs-fact-val">Imatinib mesylate (Glivec / Gleevec)</div>
+      </div>
+      <div class="cs-fact-row">
+        <div class="cs-fact-key">Company</div>
+        <div class="cs-fact-val">Novartis AG</div>
+      </div>
+      <div class="cs-fact-row">
+        <div class="cs-fact-key">Challengers</div>
+        <div class="cs-fact-val">NATCO, Cancer Patients Aid Association and other pre-grant opponents</div>
+      </div>
+      <div class="cs-fact-row">
+        <div class="cs-fact-key">Application</div>
+        <div class="cs-fact-val">1602/MAS/1998 (beta crystalline form), filed July 1998</div>
+      </div>
+      <div class="cs-fact-row">
+        <div class="cs-fact-key">Legal basis</div>
+        <div class="cs-fact-val">Section 3(d), Patents Act, 1970 (as amended in 2005)</div>
+      </div>
+      <div class="cs-fact-row">
+        <div class="cs-fact-key">Decided</div>
+        <div class="cs-fact-val">1 April 2013, Supreme Court of India, (2013) 6 SCC 1</div>
+      </div>
+      <div class="cs-fact-row">
+        <div class="cs-fact-key">Outcome</div>
+        <div class="cs-fact-val">Patent application rejected; Indian generic imatinib stays legal</div>
+      </div>
+      <div class="cs-fact-row">
+        <div class="cs-fact-key">Industry impact</div>
+        <div class="cs-fact-val">Set the test for secondary pharmaceutical patents: enhanced therapeutic efficacy, proven with data</div>
+      </div>
+    </div>
+
+    <div class="toc">
+      <div class="toc-label">In this case study</div>
+      <ul class="toc-list">
+        <li><a href="#a-drug-india-could-not-patent">A drug India could not patent</a></li>
+        <li><a href="#what-novartis-applied-for">What Novartis applied for</a></li>
+        <li><a href="#section-3d-plain-english">Section 3(d) explained</a></li>
+        <li><a href="#four-forums">Four forums, fifteen years</a></li>
+        <li><a href="#what-supreme-court-decided">What the Court decided</a></li>
+        <li><a href="#what-court-left-open">What it left open</a></li>
+        <li><a href="#the-numbers">The numbers</a></li>
+        <li><a href="#what-critics-say">What critics say</a></li>
+        <li><a href="#after-2013">What happened after</a></li>
+        <li><a href="#what-this-means">What this means for you</a></li>
+        <li><a href="#faq">Quick answers (FAQ)</a></li>
+      </ul>
+      <div class="toc-share">
+        <div class="toc-share-label">Share</div>
+        <button class="share-btn" onclick="copyLink()">Copy link</button>
+        <button class="share-btn" onclick="shareLinkedIn()">LinkedIn</button>
+      </div>
+    </div>
+
+  </aside>
+
+</div>
+
+<div class="art-foot">
+  <div class="tags-row">
+    <span class="tag-pill">Patent</span>
+    <span class="tag-pill">Evergreening</span>
+    <span class="tag-pill">Section 3(d)</span>
+    <span class="tag-pill">Glivec</span>
+    <span class="tag-pill">Novartis</span>
+    <span class="tag-pill">Case Study</span>
+    <span class="tag-pill">B.Pharma</span>
+  </div>
+</div>
+
+<section class="related">
+  <div class="related-inner">
+    <div class="related-head">Related Articles</div>
+    <div class="related-grid">
+      <a class="rel-card" href="ozempic-semaglutide-patent-cliff-india">
+        <div class="rel-cat">Case Study · Patent</div>
+        <div class="rel-title">Ozempic's Patent Just Expired in India — Here's What Cheap Semaglutide Actually Looks Like</div>
+        <div class="rel-time">12 min read</div>
+      </a>
+      <a class="rel-card" href="lipitor-patent-cliff">
+        <div class="rel-cat">Case Study · Patent</div>
+        <div class="rel-title">Lipitor's patent cliff — how the world's best-selling drug lost everything overnight</div>
+        <div class="rel-time">10 min read</div>
+      </a>
+      <a class="rel-card" href="how-drugs-are-priced-in-india">
+        <div class="rel-cat">Industry</div>
+        <div class="rel-title">How drugs are priced in India — the real explanation</div>
+        <div class="rel-time">5 min read</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-logo">
+      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="30" fill="#2d6347"/>
+        <rect x="29" y="14" width="6" height="36" rx="2" fill="#c9a84c"/>
+        <rect x="14" y="29" width="36" height="6" rx="2" fill="#c9a84c"/>
+        <circle cx="32" cy="32" r="3" fill="#fff" opacity="0.85"/>
+      </svg>
+      <span class="foot-logo-name">Figuring Out <em>Pharma</em></span>
+    </div>
+    <div class="foot-links">
+      <a href="../">Home</a>
+      <a href="../blogs">Blogs</a>
+      <a href="../case-studies">Case Studies</a>
+      
+      <a href="/#contact">Contact</a>
+      <a href="../privacy-policy">Privacy Policy</a>
+<a href="../terms">Terms</a>
+      <a href="https://www.instagram.com/figuringoutpharma/" target="_blank" style="display:flex;align-items:center;transition:color 0.2s" aria-label="Instagram">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+          <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+        </svg>
+      </a>
+      <a href="https://x.com/Figuringpharma" target="_blank" style="display:flex;align-items:center;transition:color 0.2s" aria-label="X">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L2.25 2.25h6.894l4.261 5.636 5.839-6.636zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+        </svg>
+      </a>
+    </div>
+    <div class="foot-copy">&#169; 2026 Figuring Out Pharma</div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{const h=document.documentElement;const pct=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100;document.getElementById('prog').style.width=pct+'%';});
+const headings=document.querySelectorAll('.prose h2');
+const tocLinks=document.querySelectorAll('.toc-list a');
+window.addEventListener('scroll',()=>{let current='';headings.forEach(h=>{if(h.offsetTop-120<=window.scrollY)current=h.id});tocLinks.forEach(a=>{a.classList.remove('active');if(a.getAttribute('href')==='#'+current)a.classList.add('active');});});
+function toggleTheme(){const html=document.documentElement;const dark=html.getAttribute('data-theme')==='dark';html.setAttribute('data-theme',dark?'light':'dark');document.getElementById('themeBtn').innerHTML=dark?'&#9790;':'&#9728;';localStorage.setItem('fop-theme',dark?'light':'dark');}
+const saved=localStorage.getItem('fop-theme');
+if(saved){document.documentElement.setAttribute('data-theme',saved);document.getElementById('themeBtn').innerHTML=saved==='dark'?'&#9728;':'&#9790;';}
+function toggleMobileMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
+document.querySelectorAll('.nav-mobile-menu a').forEach(function(link){link.addEventListener('click',function(){document.getElementById('mobileMenu').classList.remove('open');});});
+document.addEventListener('click',function(e){const menu=document.getElementById('mobileMenu');const btn=document.getElementById('hamburgerBtn');if(menu&&btn&&!menu.contains(e.target)&&!btn.contains(e.target)){menu.classList.remove('open');}});
+function toggleRefs(){document.getElementById('refsBox').classList.toggle('open');}
+function copyLink(){navigator.clipboard.writeText(window.location.href).then(()=>{const btn=event.target;btn.textContent='Copied!';setTimeout(()=>btn.textContent='Copy link',2000);});}
+function shareLinkedIn(){window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(window.location.href),'_blank');}
+</script>
+</body>
+</html>
