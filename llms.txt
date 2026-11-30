@@ -69,6 +69,11 @@ URL: https://figuringoutpharma.com/articles/regulatory-affairs-career-india-expl
 Topic: what is regulatory affairs in pharma, regulatory affairs career India, RA associate salary, CDSCO dossier, CTD eCTD explained, regulatory affairs vs QA vs pharmacovigilance, Ranbaxy data integrity, B.Pharm career path
 Summary: Explains what regulatory affairs is in the pharmaceutical industry and what an RA associate actually does inside an Indian pharma company, anchored in the Ranbaxy data-fraud case to show what RA guards against. Distinguishes RA from QA, pharmacovigilance, and medical writing, and gives a realistic B.Pharm-only entry path alongside CDSCO's Schedule Y, CTD/eCTD structure, and salary bands by experience tier.
 
+### Augmentin 625 Duo: uses, dosage, side effects — and why it's called 625
+URL: https://figuringoutpharma.com/articles/augmentin-625-duo-uses-dosage-side-effects
+Topic: Augmentin 625 Duo, amoxicillin clavulanic acid, 625 mg, beta-lactamase inhibitor, CDSCO spurious drugs, NSQ vs spurious, Schedule H, WHO AWaRe, antibiotic India, Clavam 625
+Summary: Explains what Augmentin 625 Duo contains (500 mg amoxicillin plus 125 mg clavulanic acid, so 625 is a sum, not a dose) and covers label indications, adult dosing, side effects and contraindications from GSK India's prescribing information. Maps CDSCO alerts naming Augmentin 625 Duo and Clavam 625 batches from 2023 to 2025, distinguishes spurious from not-of-standard-quality findings, and covers prescription status, WHO AWaRe class and NLEM price control.
+
 ---
 
 ## Case Studies
