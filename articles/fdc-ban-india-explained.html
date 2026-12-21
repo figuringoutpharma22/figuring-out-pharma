@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FDC Ban in India Explained: Why Fixed-Dose Drugs Keep Getting Banned</title>
+
+<meta name="description" content="India has banned 344, 328, 156 and now 16 more FDCs. Why courts keep reopening the fight, explained for B.Pharma students.">
+
+<meta property="og:title" content="FDC Ban in India Explained: Why Fixed-Dose Drugs Keep Getting Banned">
+<meta property="og:description" content="India has banned 344, 328, 156 and now 16 more FDCs. Why courts keep reopening the fight, explained for B.Pharma students.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://figuringoutpharma.com/articles/fdc-ban-india-explained">
+<meta property="og:image" content="https://figuringoutpharma.com/images/fdc-ban-india-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://figuringoutpharma.com/images/fdc-ban-india-cover.jpg">
+<link rel="canonical" href="https://figuringoutpharma.com/articles/fdc-ban-india-explained">
+
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --forest:#1a3a2a;--forest2:#234d38;--forest3:#2d6347;--forest4:#3a7a58;
+  --sage:#7aab8e;--sage2:#a8c9b5;
+  --cream:#faf8f2;--cream2:#f3f0e6;--cream3:#e8e3d4;
+  --gold:#c9a84c;--gold2:#e8c96a;
+  --line:#ddd8c8;--line2:#ccc6b4;
+  --text:#1c1a14;--text2:#4a4638;--text3:#8a8474;
+  --card:#ffffff;
+  --serif:'Playfair Display',Georgia,serif;
+  --body:'Source Serif 4',Georgia,serif;
+  --sans:'DM Sans',sans-serif;
+  --max:960px;--prose:680px;
+}
+[data-theme="dark"]{--cream:#0e1a14;--cream2:#132019;--cream3:#1c2e22;--line:#2a3d30;--line2:#3a5044;--text:#e8f0e4;--text2:#9db89a;--text3:#5a7464;--card:#132019;}
+html{font-size:16px;scroll-behavior:smooth;background:var(--cream)}
+body{color:var(--text);font-family:var(--body);line-height:1.7;background:var(--cream);transition:background 0.3s,color 0.3s}
+a{text-decoration:none;color:inherit}
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--gold);z-index:9999;width:0%;transition:width 0.1s linear;pointer-events:none}
+nav{background:var(--forest);position:sticky;top:0;z-index:300;border-bottom:1px solid rgba(255,255,255,0.06)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:52px;gap:2rem}
+.nav-logo{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.nav-icon{width:24px;height:24px}
+.nav-name{font-family:var(--serif);font-size:0.98rem;font-weight:700;color:#fff;letter-spacing:-0.01em;white-space:nowrap}
+.nav-name em{font-style:italic;font-weight:400;color:var(--sage2)}
+.nav-links{display:flex;gap:0;list-style:none;flex:1;justify-content:center}
+.nav-links a{font-family:var(--sans);font-size:0.7rem;font-weight:400;color:rgba(255,255,255,0.55);padding:6px 13px;transition:color 0.2s;letter-spacing:0.04em;text-transform:uppercase}
+.nav-links a:hover{color:#fff}
+.nav-right{display:flex;align-items:center;gap:0.75rem;flex-shrink:0}
+.nav-theme{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.6);width:30px;height:30px;border-radius:2px;cursor:pointer;font-size:0.82rem;transition:all 0.2s;display:flex;align-items:center;justify-content:center}
+.nav-theme:hover{background:rgba(255,255,255,0.14);color:#fff}
+.nav-sub{background:var(--gold);color:var(--forest);border:none;font-family:var(--sans);font-size:0.68rem;font-weight:600;padding:6px 14px;border-radius:2px;cursor:pointer;letter-spacing:0.05em;text-transform:uppercase;transition:all 0.2s}
+.nav-sub:hover{background:var(--gold2)}
+.nav-hamburger{display:none;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.7);width:30px;height:30px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex-shrink:0;border-radius:2px}
+.nav-hamburger span{display:block;width:14px;height:1.5px;background:currentColor}
+.nav-mobile-menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--forest2);border-bottom:1px solid rgba(255,255,255,0.08);z-index:299;padding:0.5rem 0}
+.nav-mobile-menu a{display:block;font-family:var(--sans);font-size:0.82rem;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:rgba(255,255,255,0.7);padding:1rem 1.25rem;border-bottom:1px solid rgba(255,255,255,0.06)}
+.nav-mobile-menu a:last-child{border-bottom:none}
+.art-header{background:var(--forest);padding:3.5rem 2rem 3rem;border-bottom:1px solid rgba(255,255,255,0.06)}
+.art-header-inner{max-width:var(--prose);margin:0 auto}
+.art-cat{font-family:var(--sans);font-size:0.62rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;display:flex;align-items:center;gap:8px}
+.art-cat a{color:var(--sage);transition:color 0.2s}
+.art-cat a:hover{color:var(--sage2)}
+.art-title{font-family:var(--serif);font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:700;color:#fff;line-height:1.18;letter-spacing:-0.025em;margin-bottom:1.25rem}
+.art-title em{font-style:italic;font-weight:400;color:var(--sage2)}
+.art-deck{font-family:var(--body);font-size:1.05rem;font-weight:300;color:rgba(255,255,255,0.58);line-height:1.78;font-style:italic;margin-bottom:1.75rem}
+.art-meta-row{display:flex;align-items:center;gap:1.5rem;padding-top:1.25rem;border-top:1px solid rgba(255,255,255,0.1)}
+.meta-author{font-family:var(--sans);font-size:0.78rem;font-weight:500;color:rgba(255,255,255,0.7)}
+.meta-sep{color:rgba(255,255,255,0.2);font-size:0.8rem}
+.meta-date{font-family:var(--sans);font-size:0.72rem;color:rgba(255,255,255,0.4)}
+.meta-time{font-family:var(--sans);font-size:0.7rem;font-weight:500;background:rgba(201,168,76,0.2);color:var(--gold2);padding:3px 9px;border-radius:1px;letter-spacing:0.04em}
+.cover{max-width:var(--prose);margin:0 auto;padding:2.5rem 2rem 0}
+.cover-img{width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,var(--forest2),var(--forest3));display:flex;align-items:center;justify-content:center;border:1px solid var(--line);overflow:hidden}
+.cover-caption{font-family:var(--sans);font-size:0.68rem;color:var(--text3);margin-top:0.6rem;font-style:italic;text-align:right}
+.art-layout{max-width:var(--max);margin:0 auto;padding:2.5rem 2rem 4rem;display:grid;grid-template-columns:1fr 220px;gap:4rem;align-items:start}
+.toc{position:sticky;top:70px;border:1px solid var(--line);padding:1.25rem;background:var(--cream2)}
+.toc-label{font-family:var(--sans);font-size:0.6rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);margin-bottom:0.875rem;padding-bottom:0.625rem;border-bottom:1px solid var(--line)}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:2px}
+.toc-list a{font-family:var(--sans);font-size:0.78rem;font-weight:400;color:var(--text2);padding:4px 8px;display:block;border-left:2px solid transparent;transition:all 0.2s;line-height:1.4}
+.toc-list a:hover,.toc-list a.active{color:var(--forest3);border-left-color:var(--forest3);background:var(--cream)}
+.toc-share{margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line)}
+.toc-share-label{font-family:var(--sans);font-size:0.6rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--text3);margin-bottom:0.625rem}
+.share-btn{display:block;width:100%;font-family:var(--sans);font-size:0.72rem;font-weight:500;color:var(--text2);background:var(--cream);border:1px solid var(--line);padding:7px 12px;margin-bottom:6px;cursor:pointer;text-align:left;transition:all 0.2s;letter-spacing:0.02em}
+.share-btn:hover{background:var(--forest);color:#fff;border-color:var(--forest)}
+.prose{max-width:var(--prose);font-family:var(--body);font-size:1.05rem;line-height:1.82;color:var(--text2)}
+.prose h2{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--text);line-height:1.25;letter-spacing:-0.02em;margin:2.5rem 0 1rem;padding-top:0.5rem}
+.prose h3{font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--text);line-height:1.3;margin:2rem 0 0.75rem;font-style:italic}
+.prose p{margin-bottom:1.4rem;font-weight:300}
+.prose p:last-child{margin-bottom:0}
+.prose strong{color:var(--text);font-weight:500;font-style:normal}
+.prose em{font-style:italic}
+.prose a{color:var(--forest3);text-decoration:underline;text-decoration-color:var(--sage2);text-underline-offset:3px;transition:color 0.2s}
+.prose a:hover{color:var(--forest)}
+.prose ul,.prose ol{padding-left:1.5rem;margin-bottom:1.4rem}
+.prose li{margin-bottom:0.4rem;font-weight:300}
+.prose blockquote{border-left:3px solid var(--gold);padding:0.875rem 1.25rem;margin:2rem 0;background:var(--cream2);font-style:italic;color:var(--text2)}
+.prose blockquote p{margin-bottom:0;font-size:1rem}
+.prose .callout{background:var(--cream2);border:1px solid var(--line);border-left:3px solid var(--forest3);padding:1.25rem 1.5rem;margin:2rem 0}
+.prose .callout-label{font-family:var(--sans);font-size:0.62rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--forest3);margin-bottom:0.5rem}
+.prose .callout p{margin-bottom:0;font-size:0.92rem}
+.prose hr{border:none;border-top:1px solid var(--line);margin:2.5rem 0}
+.compare-table{width:100%;border-collapse:collapse;margin:1.5rem 0 2rem;font-family:var(--sans);font-size:0.82rem}
+.compare-table th{background:var(--forest);color:#fff;padding:10px 14px;text-align:left;font-weight:600;letter-spacing:0.04em;font-size:0.72rem;text-transform:uppercase}
+.compare-table td{padding:10px 14px;border:1px solid var(--line);color:var(--text2);vertical-align:top;line-height:1.5}
+.compare-table tr:nth-child(even) td{background:var(--cream2)}
+.compare-table td:first-child{font-weight:600;color:var(--text);background:var(--cream2);font-size:0.75rem;letter-spacing:0.02em;white-space:nowrap}
+.compare-table tr:nth-child(even) td:first-child{background:var(--cream3)}
+.refs-wrap{margin:2rem 0;border:1px solid var(--line);background:var(--cream2)}
+.refs-toggle{display:flex;align-items:center;justify-content:space-between;padding:0.875rem 1.25rem;cursor:pointer;border-left:3px solid var(--forest3);transition:background 0.2s}
+.refs-toggle:hover{background:var(--cream3)}
+.refs-toggle-label{font-family:var(--sans);font-size:0.78rem;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:var(--text);display:flex;align-items:center;gap:8px}
+.refs-toggle-label::before{content:'';width:14px;height:14px;border:1px solid var(--forest3);border-radius:50%;display:inline-block;flex-shrink:0}
+.refs-count{font-family:var(--sans);font-size:0.68rem;color:var(--text3);font-weight:400;text-transform:none;letter-spacing:0}
+.refs-icon{font-family:var(--sans);font-size:0.9rem;color:var(--forest3);transition:transform 0.25s}
+.refs-wrap.open .refs-icon{transform:rotate(180deg)}
+.refs-body{max-height:0;overflow:hidden;transition:max-height 0.3s ease}
+.refs-wrap.open .refs-body{max-height:2000px}
+.refs-list{list-style:none;padding:0 1.25rem 1.25rem;margin:0;border-top:1px solid var(--line)}
+.refs-list li{font-family:var(--sans);font-size:0.8rem;color:var(--text2);line-height:1.6;padding:0.75rem 0;border-bottom:1px solid var(--line)}
+.refs-list li:last-child{border-bottom:none}
+.art-foot{max-width:var(--prose);margin:0 auto;padding:2.5rem 2rem 0;border-top:1px solid var(--line)}
+.tags-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:2rem}
+.tag-pill{font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;padding:4px 12px;border:1px solid var(--line);color:var(--text3);transition:all 0.2s;cursor:pointer}
+.tag-pill:hover{background:var(--forest);color:#fff;border-color:var(--forest)}
+.related{background:var(--cream2);border-top:1px solid var(--line);padding:3.5rem 2rem}
+.related-inner{max-width:var(--max);margin:0 auto}
+.related-head{font-family:var(--serif);font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:1.75rem;padding-bottom:0.75rem;border-bottom:2px solid var(--text);letter-spacing:-0.01em}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line)}
+.rel-card{display:block;padding:1.5rem;border-right:1px solid var(--line);cursor:pointer;transition:background 0.2s}
+.rel-card:last-child{border-right:none}
+.rel-card:hover{background:var(--cream)}
+.rel-card:hover .rel-title{color:var(--forest3)}
+.rel-cat{font-family:var(--sans);font-size:0.58rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--forest3);margin-bottom:0.5rem}
+.rel-title{font-family:var(--serif);font-size:0.95rem;font-weight:700;color:var(--text);line-height:1.35;margin-bottom:0.5rem;transition:color 0.15s;letter-spacing:-0.01em}
+.rel-time{font-family:var(--sans);font-size:0.62rem;color:var(--text3)}
+footer{background:var(--forest2);border-top:1px solid rgba(255,255,255,0.06);padding:1.25rem 2rem}
+.foot-inner{max-width:var(--max);margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.foot-logo{display:flex;align-items:center;gap:8px}
+.foot-logo svg{width:20px;height:20px}
+.foot-logo-name{font-family:var(--serif);font-size:0.85rem;font-weight:700;color:rgba(255,255,255,0.65)}
+.foot-logo-name em{font-style:italic;font-weight:400;color:var(--sage)}
+.foot-links{display:flex;gap:1.5rem}
+.foot-links a{font-family:var(--sans);font-size:0.62rem;letter-spacing:0.05em;text-transform:uppercase;color:rgba(255,255,255,0.28);transition:color 0.2s}
+.foot-links a:hover{color:var(--sage2)}
+.foot-copy{font-family:var(--sans);font-size:0.6rem;color:rgba(255,255,255,0.2)}
+@media(max-width:768px){
+  .nav-links{display:none}.nav-inner{padding:0 1.25rem}.nav-hamburger{display:flex}
+  .nav-mobile-menu.open{display:block}
+  .art-layout{grid-template-columns:1fr;padding:2rem 1.25rem 3rem}
+  .toc{position:static;margin-bottom:2rem}
+  .art-header{padding:2.5rem 1.25rem 2rem}
+  .cover{padding:1.5rem 1.25rem 0}
+  .art-foot{padding:2rem 1.25rem 0}
+  .related{padding:2.5rem 1.25rem}
+  .related-grid{grid-template-columns:1fr}
+  .rel-card{border-right:none;border-bottom:1px solid var(--line)}
+  .rel-card:last-child{border-bottom:none}
+  .foot-inner{flex-direction:column;gap:1rem;align-items:flex-start}
+  footer{padding:1.25rem}
+  .compare-table{font-size:0.74rem}
+  .compare-table th,.compare-table td{padding:8px 10px}
+  .compare-table td:first-child{white-space:normal}
+}
+@media(max-width:480px){
+  .art-title{font-size:1.7rem!important}
+  .prose{font-size:0.98rem}
+  .foot-links{flex-wrap:wrap;gap:0.75rem}
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K3ENKKGSH5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-K3ENKKGSH5');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "FDC ban in India explained — why the government keeps banning fixed-dose combinations and why courts keep reopening it",
+  "description": "India has banned 344, 328, 156 and now 16 more FDCs. Why courts keep reopening the fight, explained for B.Pharma students.",
+  "image": {"@type": "ImageObject", "url": "https://figuringoutpharma.com/images/fdc-ban-india-cover.jpg", "width": 1200, "height": 675},
+  "author": {"@type": "Person", "name": "Piyush Singh", "url": "https://figuringoutpharma.com/about"},
+  "publisher": {"@type": "Organization", "name": "Figuring Out Pharma", "url": "https://figuringoutpharma.com", "logo": {"@type": "ImageObject", "url": "https://figuringoutpharma.com/og-image.png"}},
+  "datePublished": "2026-12-20T09:00:00+05:30",
+  "dateModified": "2026-12-20T09:00:00+05:30",
+  "mainEntityOfPage": "https://figuringoutpharma.com/articles/fdc-ban-india-explained",
+  "citation": [
+    {"@type": "CreativeWork", "name": "Union of India v. Pfizer Ltd. and Others", "author": "Supreme Court of India", "datePublished": "2017"},
+    {"@type": "CreativeWork", "name": "Delhi High Court division bench judgment on diabetes FDC ban, LPA 106/2020", "author": "Delhi High Court", "datePublished": "2026"},
+    {"@type": "CreativeWork", "name": "Maxford Healthcare v. Union of India, 2026 DHC 3690", "author": "Delhi High Court", "datePublished": "2026"},
+    {"@type": "CreativeWork", "name": "Ministry of Health and Family Welfare notifications banning fixed-dose combinations under Section 26A (2016, 2018, 2024, 2026)", "author": "Ministry of Health and Family Welfare", "datePublished": "2026"},
+    {"@type": "CreativeWork", "name": "SC lifts ban on Saridon and two other drugs, September 2018", "author": "Business Standard / LiveLaw", "datePublished": "2018"},
+    {"@type": "CreativeWork", "name": "Supreme Court notice on Micro Labs SLP (C) 6591/2026, February 2026", "author": "Medical Dialogues", "datePublished": "2026"},
+    {"@type": "CreativeWork", "name": "Centre bans 16 FDCs, June 2026", "author": "The Tribune", "datePublished": "2026"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://figuringoutpharma.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://figuringoutpharma.com/blogs"},
+    {"@type": "ListItem", "position": 3, "name": "FDC ban in India explained", "item": "https://figuringoutpharma.com/articles/fdc-ban-india-explained"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is an FDC drug?", "acceptedAnswer": {"@type": "Answer", "text": "A fixed-dose combination, or FDC, is a single tablet, capsule or syrup that contains two or more active ingredients in fixed amounts. Paracetamol with caffeine is an example."}},
+    {"@type": "Question", "name": "Why does India ban FDCs?", "acceptedAnswer": {"@type": "Answer", "text": "The government says many combinations were sold without central approval and without proof that they are safe, effective and clinically justified. Bans use Section 26A of the Drugs and Cosmetics Act, 1940, which allows prohibition in the public interest."}},
+    {"@type": "Question", "name": "How many FDCs has India banned?", "acceptedAnswer": {"@type": "Answer", "text": "344 in March 2016, 328 in September 2018, 156 in August 2024, and 16 more in June 2026. Some were later challenged, stayed or reviewed, so the number currently in force is not simply the total."}},
+    {"@type": "Question", "name": "Are all FDCs banned?", "acceptedAnswer": {"@type": "Answer", "text": "No. Many FDCs are approved and widely used. Only combinations the government has judged irrational or unapproved are banned."}},
+    {"@type": "Question", "name": "Why do courts keep overturning FDC bans?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly on process: whether the right statutory body was consulted, whether companies were heard, and whether a state-licensed FDC counts as a new drug that needs central approval."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<div id="prog"></div>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="../">
+      <svg class="nav-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="30" fill="#2d6347"/>
+        <circle cx="32" cy="32" r="22" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <rect x="29" y="14" width="6" height="36" rx="2" fill="#c9a84c"/>
+        <rect x="14" y="29" width="36" height="6" rx="2" fill="#c9a84c"/>
+        <circle cx="32" cy="32" r="4" fill="#ffffff" opacity="0.85"/>
+        <circle cx="32" cy="32" r="2" fill="#c9a84c"/>
+      </svg>
+      <span class="nav-name">Figuring Out <em>Pharma</em></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../">Home</a></li>
+      <li><a href="../blogs">Blogs</a></li>
+      <li><a href="../case-studies">Case Studies</a></li>
+      <li><a href="../categories">Categories</a></li>
+      <li><a href="../about">About</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-theme" onclick="toggleTheme()" id="themeBtn">&#9790;</button>
+      <a href="https://figuring-outs-newsletter.beehiiv.com/subscribe" target="_blank"><button class="nav-sub">Subscribe</button></a>
+      <button class="nav-hamburger" onclick="toggleMobileMenu()" id="hamburgerBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav-mobile-menu" id="mobileMenu">
+    <a href="../">Home</a>
+    <a href="../blogs">Blogs</a>
+    <a href="../case-studies">Case Studies</a>
+    <a href="../categories">Categories</a>
+    <a href="../about">About</a>
+    <a href="/#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="art-header">
+  <div class="art-header-inner">
+    <div class="art-cat">
+      <a href="../blogs?cat=Regulatory">Regulatory</a>
+    </div>
+    <h1 class="art-title">
+      FDC ban in India explained — <em>why the government keeps banning fixed-dose combinations and why courts keep reopening it</em>
+    </h1>
+    <p class="art-deck">
+      India has banned 344 fixed-dose combinations, then 328, then 156, then 16 more. Every round ends up in court. The real fight is not about the drugs. It is about who gets to decide what counts as a "new drug".
+    </p>
+    <div class="art-meta-row">
+      <span class="meta-author">Piyush Singh</span>
+      <span class="meta-sep">·</span>
+      <span class="meta-date">December 2026</span>
+      <span class="meta-sep">·</span>
+      <span class="meta-time">9 min read</span>
+    </div>
+  </div>
+</header>
+
+<div class="cover">
+  <div class="cover-img">
+    <img src="../images/fdc-ban-india-cover.jpg" alt="A tablet split in two halves joined by a bridge, with a gavel beside it, illustrating the FDC ban in India" style="width:100%;height:100%;object-fit:contain;background:#fff;">
+  </div>
+  <p class="cover-caption">Illustration via Ideogram.ai</p>
+</div>
+
+<div class="art-layout">
+
+  <article class="prose">
+
+    <p>
+      In September 2018, the government banned 328 fixed-dose combination drugs in one notification. Within days, the Supreme Court pulled three of them back out. One of them was Saridon, a headache tablet that millions of Indian households had in a drawer for decades.
+    </p>
+
+    <p>
+      If you only read the headlines, that looks like a government cracking down on bad medicines and a court being soft. It is not. The Saridon episode is the cleanest view you will get of a fight that has run since 2016 and was still being argued in court in 2026: who decides whether a combination tablet is a "new drug", and what happens when the answer is the government's.
+    </p>
+
+    <h2 id="what-is-an-fdc">What is a fixed-dose combination?</h2>
+
+    <p>
+      A fixed-dose combination, or FDC, is a single tablet, capsule or syrup that contains two or more active ingredients in fixed amounts. Paracetamol plus caffeine is an FDC. So is a cough syrup with an antihistamine, a decongestant and an expectorant in one bottle.
+    </p>
+
+    <p>
+      FDCs are not bad by default. A good one can make a patient's life simpler, for example an HIV or TB regimen in one pill. The problem is the irrational ones: combinations with no clear clinical reason, ingredients that do not work together, or doses that nobody tested.
+    </p>
+
+    <h2 id="fdc-is-a-new-drug">Why an FDC is legally a "new drug"</h2>
+
+    <p>
+      This is the part textbooks skip, and it drives everything else.
+    </p>
+
+    <p>
+      Under the New Drugs and Clinical Trials Rules, 2019, and the older rules before them, a new combination of already-known drugs is treated as a new drug. A new drug needs approval from the Drugs Controller General of India (DCGI) at the Central Drugs Standard Control Organisation (CDSCO) before it can be sold. The company has to show the combination is safe, that it works, and that it makes clinical sense.
+    </p>
+
+    <p>
+      That is the rule on paper. In practice, something else happened.
+    </p>
+
+    <h2 id="licensing-gap">The licensing gap behind the problem</h2>
+
+    <p>
+      In India, the centre approves new drugs, but the states issue manufacturing licences. For years, many state licensing authorities approved combinations without the DCGI ever seeing them. The drug reached the market with a valid state licence, but not with the central approval that the law says a new drug needs.
+    </p>
+
+    <p>
+      The result was a large number of FDCs on the market that had never had the safety and efficacy scrutiny the rules require. That gap is why the government started banning them, and why every ban gets challenged. The companies say they hold valid state licences. The government says those licences cannot replace central approval for a new drug.
+    </p>
+
+    <div class="callout">
+      <div class="callout-label">The same fragmentation, a different failure</div>
+      <p>This central-versus-state split is the same structural weakness that shows up in the <a href="coldrif-cough-syrup-tragedy">Coldrif cough syrup case</a>. Licensing sits with the states, approval sits with the centre, and things fall between the two.</p>
+    </div>
+
+    <h2 id="timeline">The timeline: 2016 to 2026</h2>
+
+    <p>
+      Read this as one argument that keeps getting reopened.
+    </p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>When</th>
+          <th>What happened</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>10 March 2016</td>
+          <td>The health ministry bans 344 FDCs under Section 26A of the Drugs and Cosmetics Act, 1940, based on the recommendations of an expert committee led by Prof. C. K. Kokate. Companies go to the Delhi High Court.</td>
+        </tr>
+        <tr>
+          <td>Late 2016</td>
+          <td>The Delhi High Court quashes the 2016 orders. The matter goes to the Supreme Court.</td>
+        </tr>
+        <tr>
+          <td>2017</td>
+          <td>In <em>Union of India v. Pfizer</em>, the Supreme Court orders a fresh, detailed review of the FDCs by the statutory technical body, the Drugs Technical Advisory Board (DTAB).</td>
+        </tr>
+        <tr>
+          <td>September 2018</td>
+          <td>After that review, the government bans 328 FDCs. The Supreme Court allows three, including Saridon and Piriton Expectorant, to stay on sale while it hears more.</td>
+        </tr>
+        <tr>
+          <td>August 2024</td>
+          <td>The government bans 156 FDCs. Alkem and Entod Pharmaceuticals go to the Delhi High Court.</td>
+        </tr>
+        <tr>
+          <td>9 January 2026</td>
+          <td>A Delhi High Court division bench restores the ban on certain diabetes FDCs, treating FDCs as new drugs (LPA 106/2020).</td>
+        </tr>
+        <tr>
+          <td>23 February 2026</td>
+          <td>The Supreme Court issues notice on Micro Labs' special leave petition against that decision.</td>
+        </tr>
+        <tr>
+          <td>May 2026</td>
+          <td>The Delhi High Court upholds action against unapproved FDCs.</td>
+        </tr>
+        <tr>
+          <td>June 2026</td>
+          <td>16 more FDCs are banned with immediate effect, following a Supreme Court-directed DTAB review. The list includes penicillin-class combinations, aspirin with ethoheptazine, and some Aloe vera topical combinations.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Notice the pattern. Each ban is followed by a legal challenge. Each challenge is really about process, not about whether the drug works.
+    </p>
+
+    <h2 id="irrational">How a combination gets called irrational</h2>
+
+    <p>
+      After the 2017 Pfizer order, the question was no longer only "should this be banned?" but "who looked at it, and how?" The government now runs the review through DTAB, the statutory expert body, instead of an ad-hoc committee.
+    </p>
+
+    <p>
+      In general terms, a reviewer asks whether there is a clear clinical reason to combine these ingredients, whether the doses make sense, whether each ingredient adds something, and whether any evidence of safety and efficacy exists for the combination as sold. If the answer is no, the FDC is called irrational, and Section 26A lets the government prohibit it in the public interest.
+    </p>
+
+    <h2 id="two-sides">The two sides, in plain words</h2>
+
+    <p>
+      <strong>Companies argued</strong> that the government bypassed the statutory bodies, relied on an ad-hoc committee without safety data, exceeded the committee's mandate, and broke the principles of natural justice by not hearing them.
+    </p>
+
+    <p>
+      <strong>The government argued</strong> that FDCs introduced after 1988 are unapproved new drugs, that DTAB consultation is not mandatory for a Section 26A action, and that a Section 26A ban is a legislative action that does not need individual hearings.
+    </p>
+
+    <p>
+      Courts have not given a single final answer. That is exactly why the same argument keeps coming back.
+    </p>
+
+    <h2 id="2026-rulings">What the 2026 rulings add</h2>
+
+    <p>
+      Two recent Delhi High Court decisions matter. In January 2026, the division bench treated FDCs as new drugs in restoring the diabetes FDC ban. And in <em>Maxford Healthcare v. Union of India</em> (2026 DHC 3690), the court held that an FDC that is a "new drug" needs DCGI clearance, and that a state licence cannot stand in for it.
+    </p>
+
+    <p>
+      If the Supreme Court agrees in the Micro Labs case, the central-versus-state licensing gap behind these bans gets legally closed. That is the thing to watch.
+    </p>
+
+    <h2 id="commercial">What this means commercially</h2>
+
+    <p>
+      For a pharma company, an FDC ban is not a regulatory footnote. It is a portfolio shock.
+    </p>
+
+    <p>
+      A banned FDC means stock recalled from chemists, field force time wasted, and a product line that disappears overnight. The company that held a valid state licence loses revenue even if the drug was safe and popular.
+    </p>
+
+    <p>
+      The Micro Labs link makes this concrete. Micro Labs, the maker of Dolo 650, is the petitioner in the diabetes FDC case. The same company whose paracetamol strength decision shaped the Indian market, as we covered in <a href="dolo-650-uses-dosage-side-effects">the Dolo 650 article</a>, is now fighting a Supreme Court battle over combination products. And if you read our <a href="how-drugs-are-priced-in-india">drug pricing article</a>, you will remember the "FDC trick": a company combines a price-controlled molecule with another to step outside price controls. Bans like these are partly the regulatory answer to that trick, though not every FDC exists for that reason.
+    </p>
+
+    <h2 id="what-this-means">What this means for you</h2>
+
+    <p>
+      <strong>If you are going into regulatory affairs,</strong> this is the live case behind questions you will be asked: what is a new drug, who approves it, and what happens when a state licence and a central approval disagree? Our <a href="regulatory-affairs-career-india-explained">regulatory affairs explainer</a> covers the job itself. An RA associate working on a combination product has to know that "licensed" and "approved" are not the same thing.
+    </p>
+
+    <p>
+      <strong>If you are going into marketing or brand management,</strong> FDCs are a risk category. A brand built on a combination needs a plan for the day its approval status is questioned.
+    </p>
+
+    <p>
+      <strong>If you are going into pharmacy practice,</strong> you may be the person who handles the stock when a ban lands. Knowing which combinations are under challenge and which are actually banned is part of the job.
+    </p>
+
+    <h2 id="faq">Quick answers</h2>
+
+    <h3>What is an FDC drug?</h3>
+    <p>A fixed-dose combination, or FDC, is a single tablet, capsule or syrup that contains two or more active ingredients in fixed amounts. Paracetamol with caffeine is an example.</p>
+
+    <h3>Why does India ban FDCs?</h3>
+    <p>The government says many combinations were sold without central approval and without proof that they are safe, effective and clinically justified. Bans use Section 26A of the Drugs and Cosmetics Act, 1940, which allows prohibition in the public interest.</p>
+
+    <h3>How many FDCs has India banned?</h3>
+    <p>344 in March 2016, 328 in September 2018, 156 in August 2024, and 16 more in June 2026. Some were later challenged, stayed or reviewed, so the number currently in force is not simply the total.</p>
+
+    <h3>Are all FDCs banned?</h3>
+    <p>No. Many FDCs are approved and widely used. Only combinations the government has judged irrational or unapproved are banned.</p>
+
+    <h3>Why do courts keep overturning FDC bans?</h3>
+    <p>Mostly on process: whether the right statutory body was consulted, whether companies were heard, and whether a state-licensed FDC counts as a new drug that needs central approval.</p>
+
+    <div class="refs-wrap" id="refsBox">
+      <div class="refs-toggle" onclick="toggleRefs()">
+        <span class="refs-toggle-label">References <span class="refs-count">(7 sources)</span></span>
+        <span class="refs-icon">&#9660;</span>
+      </div>
+      <div class="refs-body">
+        <ul class="refs-list">
+          <li><em>Union of India v. Pfizer Ltd. and Others</em> (Supreme Court of India, 2017).</li>
+          <li>Delhi High Court (Division Bench). Judgment on the diabetes FDC ban, LPA 106/2020, 9 January 2026.</li>
+          <li><em>Maxford Healthcare v. Union of India</em>, 2026 DHC 3690 (Delhi High Court).</li>
+          <li>Ministry of Health and Family Welfare. Notifications prohibiting fixed-dose combinations under Section 26A of the Drugs and Cosmetics Act, 1940 (March 2016, September 2018, August 2024, June 2026).</li>
+          <li>Business Standard and LiveLaw. Reports on the Supreme Court's September 2018 order allowing Saridon and two other combinations.</li>
+          <li>Medical Dialogues. Supreme Court notice on Micro Labs SLP (C) 6591/2026, 23 February 2026.</li>
+          <li>The Tribune. Report on the 16 FDCs banned in June 2026.</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr>
+
+    <p>
+      <em>If this was useful, the next piece worth reading is on <a href="how-drugs-are-priced-in-india">how drugs are priced in India</a> — it covers the "FDC trick" and the price-control rules that sit behind many of these combinations.</em>
+    </p>
+
+  </article>
+
+  <aside>
+    <div class="toc">
+      <div class="toc-label">In this article</div>
+      <ul class="toc-list">
+        <li><a href="#what-is-an-fdc">What is an FDC?</a></li>
+        <li><a href="#fdc-is-a-new-drug">Why it is a "new drug"</a></li>
+        <li><a href="#licensing-gap">The licensing gap</a></li>
+        <li><a href="#timeline">Timeline 2016 to 2026</a></li>
+        <li><a href="#irrational">What "irrational" means</a></li>
+        <li><a href="#two-sides">The two sides</a></li>
+        <li><a href="#2026-rulings">The 2026 rulings</a></li>
+        <li><a href="#commercial">What it means commercially</a></li>
+        <li><a href="#what-this-means">What this means for you</a></li>
+        <li><a href="#faq">Quick answers (FAQ)</a></li>
+      </ul>
+      <div class="toc-share">
+        <div class="toc-share-label">Share</div>
+        <button class="share-btn" onclick="copyLink()">Copy link</button>
+        <button class="share-btn" onclick="shareLinkedIn()">LinkedIn</button>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<div class="art-foot">
+  <div class="tags-row">
+    <span class="tag-pill">Regulatory</span>
+    <span class="tag-pill">FDC</span>
+    <span class="tag-pill">Section 26A</span>
+    <span class="tag-pill">DTAB</span>
+    <span class="tag-pill">CDSCO</span>
+    <span class="tag-pill">Micro Labs</span>
+    <span class="tag-pill">B.Pharma</span>
+  </div>
+</div>
+
+<section class="related">
+  <div class="related-inner">
+    <div class="related-head">Related Articles</div>
+    <div class="related-grid">
+      <a class="rel-card" href="ucpmp-2024-explained">
+        <div class="rel-cat">Regulatory</div>
+        <div class="rel-title">UCPMP 2024 explained — pharma gift rules, free samples, and penalties</div>
+        <div class="rel-time">9 min read</div>
+      </a>
+      <a class="rel-card" href="how-drugs-are-priced-in-india">
+        <div class="rel-cat">Industry</div>
+        <div class="rel-title">How drugs are priced in India — the real explanation</div>
+        <div class="rel-time">5 min read</div>
+      </a>
+      <a class="rel-card" href="regulatory-affairs-career-india-explained">
+        <div class="rel-cat">Careers</div>
+        <div class="rel-title">What is regulatory affairs in pharma — a B.Pharma-first explainer</div>
+        <div class="rel-time">9 min read</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-logo">
+      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="30" fill="#2d6347"/>
+        <rect x="29" y="14" width="6" height="36" rx="2" fill="#c9a84c"/>
+        <rect x="14" y="29" width="36" height="6" rx="2" fill="#c9a84c"/>
+        <circle cx="32" cy="32" r="3" fill="#fff" opacity="0.85"/>
+      </svg>
+      <span class="foot-logo-name">Figuring Out <em>Pharma</em></span>
+    </div>
+    <div class="foot-links">
+      <a href="../">Home</a>
+      <a href="../blogs">Blogs</a>
+      <a href="../case-studies">Case Studies</a>
+      <a href="/#contact">Contact</a>
+      <a href="../privacy-policy">Privacy Policy</a>
+      <a href="../terms">Terms</a>
+      <a href="https://www.instagram.com/figuringoutpharma/" target="_blank" style="display:flex;align-items:center;transition:color 0.2s" aria-label="Instagram">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+          <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+        </svg>
+      </a>
+      <a href="https://x.com/Figuringpharma" target="_blank" style="display:flex;align-items:center;transition:color 0.2s" aria-label="X">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L2.25 2.25h6.894l4.261 5.636 5.839-6.636zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+        </svg>
+      </a>
+    </div>
+    <div class="foot-copy">&#169; 2026 Figuring Out Pharma</div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{const h=document.documentElement;const pct=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100;document.getElementById('prog').style.width=pct+'%';});
+const headings=document.querySelectorAll('.prose h2');
+const tocLinks=document.querySelectorAll('.toc-list a');
+window.addEventListener('scroll',()=>{let current='';headings.forEach(h=>{if(h.offsetTop-120<=window.scrollY)current=h.id});tocLinks.forEach(a=>{a.classList.remove('active');if(a.getAttribute('href')==='#'+current)a.classList.add('active');});});
+function toggleTheme(){const html=document.documentElement;const dark=html.getAttribute('data-theme')==='dark';html.setAttribute('data-theme',dark?'light':'dark');document.getElementById('themeBtn').innerHTML=dark?'&#9790;':'&#9728;';localStorage.setItem('fop-theme',dark?'light':'dark');}
+const saved=localStorage.getItem('fop-theme');
+if(saved){document.documentElement.setAttribute('data-theme',saved);document.getElementById('themeBtn').innerHTML=saved==='dark'?'&#9728;':'&#9790;';}
+function toggleMobileMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
+document.querySelectorAll('.nav-mobile-menu a').forEach(function(link){link.addEventListener('click',function(){document.getElementById('mobileMenu').classList.remove('open');});});
+document.addEventListener('click',function(e){const menu=document.getElementById('mobileMenu');const btn=document.getElementById('hamburgerBtn');if(menu&&btn&&!menu.contains(e.target)&&!btn.contains(e.target)){menu.classList.remove('open');}});
+function toggleRefs(){document.getElementById('refsBox').classList.toggle('open');}
+function copyLink(){navigator.clipboard.writeText(window.location.href).then(()=>{const btn=event.target;btn.textContent='Copied!';setTimeout(()=>btn.textContent='Copy link',2000);});}
+function shareLinkedIn(){window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(window.location.href),'_blank');}
+</script>
+</body>
+</html>
